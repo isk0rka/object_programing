@@ -120,7 +120,7 @@ valgrind --leak-check=full ./app
 Меню при запуске:
 
 ```
-=== Student Registry (foo bus edition) ===
+=== Student Registry ===
 1. Показать всех
 2. Добавить студента
 3. Удалить по индексу

@@ -5,7 +5,7 @@
 
 static void menu()
 {
-    std::cout << "\n=== Student Registry (foo bus edition) ===\n"
+    std::cout << "\n=== Student Registry ===\n"
               << "1. Показать всех\n"
               << "2. Добавить студента\n"
               << "3. Удалить по индексу\n"
@@ -45,7 +45,7 @@ int main(int argc, char const *argv[])
                 std::cout << "Индекс: ";
                 if (!std::getline(std::cin, line)) break;
                 try { idx = std::stoi(line); }
-                catch (...) { std::cout << "Это не число (foo bus)." << std::endl; break; }
+                catch (...) { std::cout << "Это не число." << std::endl; break; }
                 reg->removeStudent(idx);
                 break;
             }
@@ -62,7 +62,7 @@ int main(int argc, char const *argv[])
                 std::cout << "Минимальный балл: ";
                 if (!std::getline(std::cin, line)) break;
                 try { minScore = std::stod(line); }
-                catch (...) { std::cout << "Это не число (foo bus)." << std::endl; break; }
+                catch (...) { std::cout << "Это не число." << std::endl; break; }
                 reg->filterByScore(minScore);
                 break;
             }
@@ -81,7 +81,7 @@ int main(int argc, char const *argv[])
                 break;
             }
             default:
-                std::cout << "Нет такой опции (foo bus)." << std::endl;
+                std::cout << "Нет такой опции." << std::endl;
         }
     }
 

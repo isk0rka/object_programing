@@ -11,7 +11,7 @@ static bool readField(const char* prompt, std::string& out)
         std::cout << prompt;
         if (!std::getline(std::cin, out)) return false;
         if (!out.empty()) return true;
-        std::cout << "Значение не может быть пустым (foo bus)." << std::endl;
+        std::cout << "Значение не может быть пустым ." << std::endl;
     }
 }
 
@@ -20,7 +20,7 @@ static bool readInt(const char* prompt, int& out)
     std::string line;
     if (!readField(prompt, line)) return false;
     try { out = std::stoi(line); }
-    catch (...) { std::cout << "Это не число (foo bus)." << std::endl; return false; }
+    catch (...) { std::cout << "Это не число ." << std::endl; return false; }
     return true;
 }
 
@@ -29,7 +29,7 @@ static bool readDouble(const char* prompt, double& out)
     std::string line;
     if (!readField(prompt, line)) return false;
     try { out = std::stod(line); }
-    catch (...) { std::cout << "Это не число (foo bus)." << std::endl; return false; }
+    catch (...) { std::cout << "Это не число ." << std::endl; return false; }
     return true;
 }
 
@@ -106,7 +106,7 @@ void StudentRegistry::removeStudent(int index)
 {
     if (index < 0 || index >= count)
     {
-        std::cout << "Некорректный индекс (foo bus)." << std::endl;
+        std::cout << "Некорректный индекс ." << std::endl;
         return;
     }
     for (int i = index; i < count - 1; i++)
@@ -142,7 +142,7 @@ void StudentRegistry::filterByFaculty(const std::string& faculty) const
             found = true;
         }
     }
-    if (!found) std::cout << "Ничего не найдено (foo bus)." << std::endl;
+    if (!found) std::cout << "Ничего не найдено ." << std::endl;
 }
 
 void StudentRegistry::filterByScore(double minScore) const
