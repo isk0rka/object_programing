@@ -15,7 +15,7 @@
  <`-....__.'  
 ```
 
-# Student Registry — «foo bus edition»
+# Student Registry
 
 Учебный многофайловый проект на C++11.
 
