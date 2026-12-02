@@ -95,7 +95,7 @@ void StudentRegistry::addStudentInteractive()
     {
         if (!readDouble("Введите средний балл (0..5): ", score)) return;
         if (score >= 0.0 && score <= 5.0) break;
-        std::cout << "Ну кто так делает? Попробуйте снова." << std::endl;
+        std::cout << "Попробуйте снова." << std::endl;
     }
 
     student tmp(name, fam, father, faculty, specif, groop, score);
