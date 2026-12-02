@@ -38,7 +38,6 @@ student::student(const student& other)
     specif = other.specif;
     groop = other.groop;
     score = other.score;
-    // счётчик не увеличиваем — так задумано (наверное)
 }
 
 student::~student()
