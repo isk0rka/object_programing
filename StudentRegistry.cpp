@@ -24,7 +24,8 @@ static bool readInt(const char* prompt, int& out)
     return true;
 }
 
-static bool readDouble(const char* prompt, double& out)
+static bool     
+readDouble(const char* prompt, double& out)
 {
     std::string line;
     if (!readField(prompt, line)) return false;
